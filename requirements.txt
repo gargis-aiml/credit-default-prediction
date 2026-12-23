@@ -1,0 +1,21 @@
+# Data manipulation
+pandas
+numpy
+
+# Data visualisation
+matplotlib
+seaborn
+
+# Machine learning
+scikit-learn
+xgboost
+
+# Model explainability
+shap
+
+# Model saving and loading
+joblib
+
+# Jupyter notebooks
+jupyter
+ipykernel
